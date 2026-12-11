@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Lucas Baldoni</title>
+    <link>https://lucasbaldoni.github.io/</link>
+    <description>Recent content on Lucas Baldoni</description>
+    <generator>Hugo -- 0.139.3</generator>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 01 Jan 0001 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://lucasbaldoni.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>About</title>
+      <link>https://lucasbaldoni.github.io/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://lucasbaldoni.github.io/about/</guid>
+      <description>&lt;p&gt;I&amp;rsquo;m Lucas Baldoni, a backend engineer with more than 15 years of experience. I spent my first years in Java and the last six in Go, at Brubank, one of Argentina&amp;rsquo;s largest digital banks.&lt;/p&gt;
+&lt;p&gt;Today I&amp;rsquo;m a Staff Engineer leading Platform. My team owns how software gets built, reviewed, deployed and operated across ~200 services: CI/CD, the internal developer portal, security, and the tooling that lets engineering work with AI. Before that I spent years on the backend side, breaking a monolith into services, designing event-driven and GraphQL architectures, and writing the guidelines other teams build on.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
